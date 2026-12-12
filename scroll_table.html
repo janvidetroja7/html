@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Scrollable Table</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+        }
+
+        .table-container {
+            width: 600px;
+            height: 250px;
+            overflow-y: auto;
+            overflow-x: auto;
+            border: 2px solid black;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: black;
+            color: white;
+            position: sticky;
+            top: 0;
+        }
+
+        tr:nth-child(even) {
+            background-color: lightgray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Student Information</h2>
+
+    <div class="table-container">
+
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>City</th>
+                <th>Age</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>Mayur</td>
+                <td>Bhavnagar</td>
+                <td>21</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Rahul</td>
+                <td>Rajkot</td>
+                <td>22</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Amit</td>
+                <td>Ahmedabad</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Jay</td>
+                <td>Surat</td>
+                <td>23</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Ravi</td>
+                <td>Vadodara</td>
+                <td>21</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>Krish</td>
+                <td>Junagadh</td>
+                <td>22</td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>Dev</td>
+                <td>Gandhinagar</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>8</td>
+                <td>Harsh</td>
+                <td>Jamnagar</td>
+                <td>24</td>
+            </tr>
+            <tr>
+                <td>9</td>
+                <td>Meet</td>
+                <td>Porbandar</td>
+                <td>21</td>
+            </tr>
+            <tr>
+                <td>10</td>
+                <td>Vijay</td>
+                <td>Morbi</td>
+                <td>22</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</body>
+</html>
